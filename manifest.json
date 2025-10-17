@@ -1,0 +1,9 @@
+{
+    "id": "multi-timeline-plugin",
+    "name": "Multi Timeline Plugin",
+    "version": "1.0.0",
+    "minAppVersion": "1.9.14",
+    "description": "Generate vertical character timeline from scene data",
+    "author": "DirectKidman",
+    "isDesktopOnly": false
+}
